@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, saya Zetsu Putih Itam 👋
 
-<!--
-**zetsuputihitam/zetsuputihitam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Researcher & CTO** yang tertarik pada riset teknologi, arsitektur sistem, dan pengembangan solusi berbasis data.
 
-Here are some ideas to get you started:
+## Tentang Saya
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Menjembatani riset dan implementasi produk
+- Merancang sistem yang skalabel, aman, dan mudah dipelihara
+- Membuat keputusan teknologi berbasis bukti dan dampak
+
+## Fokus
+
+- Artificial Intelligence & Machine Learning
+- Software Architecture & Engineering Leadership
+- Research, Experimentation, and Data-Driven Decisions
+
+## Kolaborasi
+
+Terbuka untuk berdiskusi tentang riset, teknologi, dan pembangunan produk yang berdampak.
+
+---
+
+[![GitHub](https://img.shields.io/badge/GitHub-zetsuputihitam-181717?logo=github)](https://github.com/zetsuputihitam)
